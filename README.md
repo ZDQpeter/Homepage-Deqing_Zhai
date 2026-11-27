@@ -266,9 +266,19 @@ For more details, may also check my [LinkedIn](https://www.linkedin.com/in/deqin
 
 -------------------------------------------------------------------
 # Patents:
+[4] **Deqing Zhai**, Subodh Bahadure and Sachin Gupta, "Closed-Loop Self-Learning AI DCP Performance Curves and Multi-Plant Dispatch", Honeywell IDF-252964, Patent Filed - Approved [2026-11-12]
+
+[3] **Deqing Zhai**, Harsha Mathur, Subodh Bahadure and Sachin Gupta, "Memory Model for Autonomous Optimization Continuity During Telemetry Loss", Honeywell IDF-252463, Patent Filed - Approved [2026-09-24].
+
+[2] **Deqing Zhai**, Chun Wei Wong, Subodh Bahadure and Sachin Gupta, "Agentic AI for Energy Optimization - Off-Coil Temperature Optimization", Honeywell IDF-252288, Patent Filed - Approved [2026-09-02]
+
 [1] **Deqing Zhai**, Chun Wei Wong, Subodh Bahadure, Magesh Lingan and Sachin Gupta, "LLM-enabled Insights & Recommendations for Carbon and Energy Management (CEM) - Energy Conservative Measures (ECM)", Honeywell IDF-251600, Patent Filed - Approved [2026-06-24].
 
-[2] **Deqing Zhai**, Harsha Mathur, Subodh Bahadure and Sachin Gupta, "Memory Model for Autonomous Optimization Continuity During Telemetry Loss", Honeywell IDF-252463, Patent Filed - Approved [2026-09-24].
+
+
+
+
+
 
 -------------------------------------------------------------------
 
@@ -353,4 +363,4 @@ For more details, may also check my [LinkedIn](https://www.linkedin.com/in/deqin
 
 Any enquiry, please feel free to contact me via e-mail at: dzhai001 [at] e.ntu.edu.sg. 
 
-Last Updated: 2026-11-10 15:33 (SGT)
+Last Updated: 2026-11-27 20:19 (SGT)
