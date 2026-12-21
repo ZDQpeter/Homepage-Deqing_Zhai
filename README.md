@@ -266,6 +266,9 @@ For more details, may also check my [LinkedIn](https://www.linkedin.com/in/deqin
 
 -------------------------------------------------------------------
 # Patents:
+[5] **Deqing Zhai**, Chun Wei Wong, Subodh Bahadure and Sachin Gupta, "Cognition Box – DCP Cost Aware Model Engine Dynamic Source-to-Load
+Delivered Marginal Cooling Cost", Honeywell IDF-254950, Patent Filed - Approved [2026-12-07]
+
 [4] **Deqing Zhai**, Subodh Bahadure and Sachin Gupta, "Closed-Loop Self-Learning AI DCP Performance Curves and Multi-Plant Dispatch", Honeywell IDF-252964, Patent Filed - Approved [2026-11-12]
 
 [3] **Deqing Zhai**, Harsha Mathur, Subodh Bahadure and Sachin Gupta, "Memory Model for Autonomous Optimization Continuity During Telemetry Loss", Honeywell IDF-252463, Patent Filed - Approved [2026-09-24].
