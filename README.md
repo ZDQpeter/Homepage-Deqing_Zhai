@@ -366,4 +366,4 @@ Delivered Marginal Cooling Cost", Honeywell IDF-254950, Patent Filed - Approved 
 
 Any enquiry, please feel free to contact me via e-mail at: dzhai001 [at] e.ntu.edu.sg. 
 
-Last Updated: 2026-11-27 20:19 (SGT)
+Last Updated: 2026-12-21 14:21 (SGT)
